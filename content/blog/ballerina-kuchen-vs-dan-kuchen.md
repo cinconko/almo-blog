@@ -2,7 +2,8 @@
 title: Ballerina Küchen, nebo DAN Küchen? Německá a rakouská kuchyně
 date: 2026-12-13
 description: V čem se liší německé kuchyně Ballerina Küchen a rakouské DAN Küchen a jak mezi nimi vybrat tu pravou pro Vaši domácnost.
-draft: true
+cover: /img/realizace/r8.webp
+coverAlt: Světlá bezúchytková kuchyně s ostrůvkem
 ---
 
 V naší prodejně v Rudné u Prahy nabízíme kuchyně dvou výrobců: německé **Ballerina Küchen** a rakouské **DAN Küchen**. Obě značky vyrábějí kuchyně na míru a obě mají za sebou desítky let zkušeností. Přesto se v něčem liší. Tady je stručné srovnání, které Vám pomůže zorientovat se ještě před konzultací.
