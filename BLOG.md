@@ -45,8 +45,9 @@ Pod hlavičkou běžný Markdown: `## Mezititulek`, `**tučně**`, odrážky `-`
 - Odkazy na web: realizace `/#realizace`, značky `/#znacky`, kontakt `/#kontakt`.
 - Ideální délka 500–1200 slov, krátké odstavce, mezititulky každých pár odstavců.
 
-## Kontrola a odeslání
+## Zveřejnění a odebrání
 
-1. `npm run dev` a otevřete `http://localhost:3000/blog`: článek se musí zobrazit bez chyby.
-2. `npm run build` musí projít (chybná hlavička nebo název souboru build zastaví se srozumitelnou chybou).
-3. Pošlete změny jako **pull request** do větve `almo-redesign`. Na web se článek dostane až po schválení a nasazení (Vercel a `./scripts/build-static.sh` pro Websupport).
+- **Přidat článek:** nahrajte nový soubor do `content/blog/` ve větvi `main`.
+- **Odebrat článek:** smažte jeho soubor z `content/blog/` ve větvi `main`.
+- Každá změna v `content/blog/` ve větvi `main` spustí automatické nasazení. Na almointerier.cz se projeví zhruba za 5–10 minut.
+- Průběh a případnou chybu najdete v repozitáři `almo-web` na záložce Actions (běh „Nasazení na almointerier.cz“). Chybná hlavička nebo název souboru sestavení zastaví a web zůstane beze změny.
