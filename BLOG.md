@@ -49,5 +49,5 @@ Pod hlavičkou běžný Markdown: `## Mezititulek`, `**tučně**`, odrážky `-`
 
 - **Přidat článek:** nahrajte nový soubor do `content/blog/` ve větvi `main`.
 - **Odebrat článek:** smažte jeho soubor z `content/blog/` ve větvi `main`.
-- Každá změna v `content/blog/` ve větvi `main` spustí automatické nasazení. Na almointerier.cz se projeví zhruba za 5–10 minut.
+- Každá změna v `content/blog/` ve větvi `main` se na almointerier.cz projeví automaticky: web kontroluje změny každých 30 minut mezi 6:00 a 23:00, takže nejpozději zhruba do 40 minut (změna v noci až ráno po 6:00).
 - Průběh a případnou chybu najdete v repozitáři `almo-web` na záložce Actions (běh „Nasazení na almointerier.cz“). Chybná hlavička nebo název souboru sestavení zastaví a web zůstane beze změny.
