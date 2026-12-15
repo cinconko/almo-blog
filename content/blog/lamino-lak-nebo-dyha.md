@@ -2,7 +2,6 @@
 title: Lamino, lak, nebo dýha? Jak vybrat povrch kuchyňských dvířek
 date: 2026-12-15
 description: Srovnání tří nejčastějších povrchů kuchyňských dvířek. Co vydrží, jak se o ně starat a pro koho se který hodí.
-draft: true
 ---
 
 Dvířka jsou to první, čeho si na kuchyni všimnete, a zároveň to, na co sáhnete nejčastěji. Povrch proto ovlivňuje nejen vzhled, ale i to, jak se Vám bude s kuchyní žít. Nejčastěji se rozhoduje mezi laminem, lakem a dýhou. Každý má své silné stránky.
