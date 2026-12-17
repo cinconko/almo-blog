@@ -1,0 +1,25 @@
+# Po změně článků v main hned spustí nasazení webu v almo-web (místo čekání na jeho časovač).
+# Potřebný secret: DEPLOY_TRIGGER_TOKEN = fine-grained token jen pro cinconko/almo-web
+# s jediným oprávněním "Actions: Read and write". Umí jen spustit nasazení, nic nečte ani nemění.
+# Bez tokenu se krok přeskočí a web nasadí časovač v almo-web (může trvat i hodiny).
+name: Spustit nasazení webu
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/blog/**"]
+  workflow_dispatch:
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Spustit nasazení v almo-web
+        env:
+          GH_TOKEN: ${{ secrets.DEPLOY_TRIGGER_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::DEPLOY_TRIGGER_TOKEN není nastavený, web nasadí časovač v almo-web."; exit 0
+          fi
+          gh workflow run deploy-websupport.yml -R cinconko/almo-web --ref almo-redesign
+          echo "Nasazení spuštěno: https://github.com/cinconko/almo-web/actions"
